@@ -4,7 +4,7 @@
 
 ### Farmers can put products with different characteristics , declare availability and their coordinates can be accessed on google maps while enjoying many more features.
 
-### Customers can get it contact , plan for a pick up date and filter products based on category.
+### Customers can get in contact , plan for a pick up date and filter products based on category.
 
 <img width="1918" height="981" alt="Screenshot (187)" src="https://github.com/user-attachments/assets/2372b4c2-8b2b-4115-a51b-57b9f37e49e7" />
 
